@@ -9,3 +9,4 @@ I've used DOSBox with D-Fend Reloaded to create and export the system state in s
 ## What can I do with it?
 Well for one you run Windows 3.11 as it was back in '93. I included several application which were my daily drivers which include PageMaker 5.0, Adobe Type Manager and a few fun little games also. The audio subsytem works however I have found that I can cause a crash by following specific steps when playing around with the Creative Labs software controls. MIDI is functional and will also take advantage of host connected external MIDI where present. In my testing I have connected a Casio CTK-3200 MIDI keyboard via USB. On Windows it's possible to capture this via Device Manager as depicted below.
 
+![D-Fend Reloaded MIDI configuration](https://github.com/ashley-au/Windows-3.11-DOSBox/blob/master/Screenshot%20(005).png)
